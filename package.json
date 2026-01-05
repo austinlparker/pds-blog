@@ -41,6 +41,7 @@
     "unified": "^11.0.5"
   },
   "devDependencies": {
+    "@atproto/lex-cli": "^0.9.8",
     "@eslint/eslintrc": "^3",
     "@opennextjs/cloudflare": "^0.3.3",
     "@tailwindcss/typography": "^0.5.15",
